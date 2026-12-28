@@ -6,8 +6,6 @@ title: Jun Du # the website title (if blank, full name will be used instead)
 first_name: Jun
 middle_name:
 last_name: Du
-contact_note: >
-  The best way to reach me is by email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Jun Du is an Associate Professor (Project Professor) at the National Space Science Center, Chinese Academy of Sciences. His research explores impact cratering, volcanism, surface degradation, and returned samples across the Moon, Mercury, and other planetary bodies.
 footer_text: >

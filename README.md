@@ -48,7 +48,7 @@ bundle install
 | 新闻 | `_news/` |
 | Grants 完整列表 | `_pages/grants.md` |
 | Grants 数据（首页显示前 5 项） | `_data/grants.yml` |
-| 社交链接（邮箱、Google Scholar、ORCID、GitHub、CV） | `_data/socials.yml` |
+| 社交链接（邮箱、Google Scholar、ORCID、GitHub） | `_data/socials.yml` |
 | CV 网页版 | `_data/cv.yml` |
 | CV PDF 源文件 | `cv/Jun_Du_CV.tex` |
 | 头像 | `assets/img/prof_pic.jpg` |
