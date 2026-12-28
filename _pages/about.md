@@ -33,7 +33,96 @@ I received my Ph.D. in Photogrammetry and Remote Sensing from Peking University 
 
 For research collaborations or speaking invitations, please [email me](mailto:dujun@nssc.ac.cn).
 
+<h2 class="grants-heading">Grants and Funding</h2>
+
+<p class="grant-note">USD amounts are approximate, converted at 1 USD ≈ 6.69 CNY (December 2026). Amounts are shown where available.</p>
+
+<div class="grant-list">
+  <div class="grant-item">
+    <div class="grant-funder"><strong>National Natural Science Foundation of China</strong> · Innovative Research Group Program</div>
+    <div class="grant-title">Origin and Evolution of Lunar Surface Water</div>
+    <div class="grant-meta">Grant 42621003 · 2027-01-01 – 2031-12-31 · ≈ USD 1.50 million · Participant</div>
+  </div>
+
+  <div class="grant-item">
+    <div class="grant-funder"><strong>National Natural Science Foundation of China</strong> · Major Program</div>
+    <div class="grant-title">Integrated Validation and Application of Multi-Source Remote Sensing Data and Models for Precise Lunar Resource Exploration</div>
+    <div class="grant-meta">Grant 42595543 · 2026-01-01 – 2030-12-31 · ≈ USD 0.45 million · Principal Investigator</div>
+  </div>
+
+  <div class="grant-item">
+    <div class="grant-funder"><strong>National Natural Science Foundation of China</strong> · Major Program</div>
+    <div class="grant-title">Theory and Methods for Precision Lunar Mapping and Remote Sensing</div>
+    <div class="grant-meta">Grant 42595540 · 2026-01-01 – 2030-12-31 · ≈ USD 2.20 million · Participant</div>
+  </div>
+
+  <div class="grant-item">
+    <div class="grant-funder"><strong>National Natural Science Foundation of China</strong> · General Program</div>
+    <div class="grant-title">Provenance of Lunar Samples Considering the Contribution of Distal Crater Rays</div>
+    <div class="grant-meta">Grant 42578003 · 2026-01-01 – 2029-12-31 · ≈ USD 74,800 · Principal Investigator</div>
+  </div>
+
+  <div class="grant-item">
+    <div class="grant-funder"><strong>Chinese Academy of Sciences</strong> · Startup Fund</div>
+    <div class="grant-meta">2025-08-01 – 2028-08-01 · ≈ USD 299,000 · Principal Investigator</div>
+  </div>
+
+  <div class="grant-item">
+    <div class="grant-funder"><strong>National Natural Science Foundation of China</strong> · Special Program</div>
+    <div class="grant-title">Strategic Research: Development Strategy for Space and Planetary Science</div>
+    <div class="grant-meta">Grant 42542007 · 2025-08-01 – 2026-12-31 · ≈ USD 29,900 · Participant</div>
+  </div>
+
+  <div class="grant-item">
+    <div class="grant-funder"><strong>NASA Lunar Data Analysis Program</strong></div>
+    <div class="grant-meta">Grant 80NSSC21K1719 · 2021–2024 · Participant</div>
+  </div>
+
+  <div class="grant-item">
+    <div class="grant-funder"><strong>Chang'E 5 Lunar Sample Analysis Program</strong></div>
+    <div class="grant-meta">Grant CE5C0000YJYX051 · 2021–2022 · Principal Investigator</div>
+  </div>
+
+  <div class="grant-item">
+    <div class="grant-funder"><strong>China Scholarship Council Fellowship</strong></div>
+    <div class="grant-meta">Grant 201606010077 · 2017–2018 · Principal Investigator</div>
+  </div>
+</div>
+
 <style>
+  .grant-note {
+    margin-bottom: 1rem;
+    font-size: 0.86rem;
+    opacity: 0.7;
+  }
+
+  .grant-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .grant-item {
+    padding-left: 0.9rem;
+    border-left: 3px solid var(--global-theme-color);
+  }
+
+  .grant-funder {
+    font-size: 0.95rem;
+  }
+
+  .grant-title {
+    margin-top: 0.15rem;
+    font-style: italic;
+  }
+
+  .grant-meta {
+    margin-top: 0.15rem;
+    font-size: 0.86rem;
+    opacity: 0.72;
+  }
+
   .post-header .post-title::after {
     content: "（都骏）";
     font-size: 0.75em;
@@ -42,6 +131,10 @@ For research collaborations or speaking invitations, please [email me](mailto:du
 
   .post h2 {
     text-transform: capitalize;
+  }
+
+  .post h2.grants-heading {
+    text-transform: none;
   }
 
   @media (max-width: 575.98px) {

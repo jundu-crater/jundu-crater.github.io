@@ -73,19 +73,6 @@ cv:
         highlights:
           - "Advisor: Prof. Yang Liu"
 
-    Grants and Funding:
-      - label: "Chang'E 5 Lunar Sample Analysis Program (CE5C0000YJYX051)"
-        details: Principal Investigator, 2021–2022
-      - label: "China Scholarship Council Fellowship (201606010077)"
-        details: Principal Investigator, 2017–2018
-      - label: "NASA Lunar Data Analysis Program (80NSSC21K1719)"
-        details: Participant, 2021–2024
-
-    Research Interests:
-      - bullet: "Numerical simulations of surface processes on the Moon and planets, with a focus on impact cratering and volcanism."
-      - bullet: "Implications of surface processes for the evolution of the Moon and planets, including the orbital evolution of small bodies and the internal thermochemical evolution of planets."
-      - bullet: "Analysis of returned samples from the Moon and planets (e.g., Chang'E-5, Chang'E-6, and future Tianwen-2 and Tianwen-3), investigating the source craters of impact melts and the physical and chemical modification of samples by micrometeoroid bombardment."
-
     Awards:
       - title: Purdue Postdoc Travel Grant
         date: 2024
