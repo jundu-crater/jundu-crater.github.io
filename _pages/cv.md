@@ -4,7 +4,6 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 5
-cv_pdf: /assets/pdf/Jun_Du_CV.pdf
 cv_format: rendercv # options: rendercv, jsonresume
-description: Full curriculum vitae. Download the PDF for a printable version.
+description: Full curriculum vitae.
 ---
