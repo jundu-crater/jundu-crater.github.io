@@ -89,9 +89,9 @@ cv:
       - title: Peking University President's Scholarship
         date: 2013
         awarder: Peking University
-        summary: Awarded for 2013–2015.
       - title: National Scholarship
         date: 2012
+        awarder: Ministry of Education, PRC
 
     Service:
       - bullet: "Reviewer for <em>Journal of Geophysical Research: Planets</em>."
