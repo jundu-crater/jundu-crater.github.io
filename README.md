@@ -2,7 +2,7 @@
 
 基于 [al-folio](https://github.com/alshedivat/al-folio) 构建的个人学术网站，包含主页、研究、论文、新闻和 CV。
 
-- 线上地址（当前配置）：<https://jundu.github.io>
+- 线上地址（当前配置）：<https://jundu-crater.github.io>
 - 主页内容：个人简介、研究兴趣、新闻和精选论文
 - 其他页面：Research、Publications、CV、News
 
@@ -131,31 +131,26 @@ grep -RIn "你的手机号" _site
 当前网站在 `_config.yml` 中配置为：
 
 ```yaml
-url: https://jundu.github.io
+url: https://jundu-crater.github.io
 baseurl:
 ```
 
-GitHub Pages 的个人主页地址必须与账号名对应。因此：
-
-- 要发布到 **https://jundu.github.io**：仓库必须属于 GitHub 账号 **`jundu`**，仓库名必须是 **`jundu.github.io`**。
-- 如果你实际使用的是 **`jundu-dr-crater`** 账号：请把 `_config.yml` 的 `url` 改为 `https://jundu-dr-crater.github.io`，并把仓库命名为 `jundu-dr-crater.github.io`。
-
-这两个地址不能混用，`jundu.github.io` 不会自动指向 `jundu-dr-crater` 的仓库。
+GitHub Pages 的个人主页地址与账号名对应。当前账号是 **`jundu-crater`**，所以仓库名应为 **`jundu-crater.github.io`**，发布地址为 **<https://jundu-crater.github.io>**。
 
 发布步骤：
 
-1. 在对应 GitHub 账号下创建名为 `<账号>.github.io` 的公开仓库。
+1. 在 GitHub 账号 `jundu-crater` 下创建仓库 `jundu-crater.github.io`。
 2. 在本目录关联远程仓库并推送：
 
    ```bash
-   git remote add origin git@github.com:<账号>/<账号>.github.io.git
+   git remote add origin git@github.com:jundu-crater/jundu-crater.github.io.git
    git push -u origin main
    ```
 
 3. 打开仓库的 **Settings → Actions → General**，把 **Workflow permissions** 设为 **Read and write permissions**。
 4. 推送后，仓库的 **Actions** 标签页会自动运行 **Deploy site**。它会在 `gh-pages` 分支生成静态站点。
 5. 在仓库的 **Settings → Pages** 中，把 **Build and deployment → Source** 设为 **Deploy from a branch**，分支选择 **gh-pages**，目录选择 **/ (root)**。
-6. 等待 Actions 和 Pages 完成，然后访问对应的 `https://<账号>.github.io`。
+6. 等待 Actions 和 Pages 完成，然后访问 <https://jundu-crater.github.io>。
 
 部署工作流位于 `.github/workflows/deploy.yml`，每次推送到 `main` 都会自动重新构建。
 
