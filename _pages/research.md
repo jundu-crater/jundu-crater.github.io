@@ -1,6 +1,6 @@
 ---
 layout: page
-title: research
+title: Research
 permalink: /research/
 description: How impacts, volcanism, and space weathering shape the surfaces and interiors of planetary bodies.
 nav: true

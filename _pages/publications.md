@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
 description: Peer-reviewed papers in reversed chronological order. My name is highlighted.
 nav: true
 nav_order: 2

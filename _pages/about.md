@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: Associate Professor (Project Professor), <a href='https://english.nssc.ac.cn/'>National Space Science Center</a>, Chinese Academy of Sciences
 
@@ -34,6 +34,10 @@ I received my Ph.D. in Photogrammetry and Remote Sensing from Peking University 
 For research collaborations or speaking invitations, please [email me](mailto:dujun@nssc.ac.cn).
 
 <style>
+  .post h2 {
+    text-transform: capitalize;
+  }
+
   @media (max-width: 575.98px) {
     .profile {
       float: none !important;
