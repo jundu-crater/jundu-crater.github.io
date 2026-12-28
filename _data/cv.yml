@@ -61,6 +61,8 @@ cv:
         start_date: 2021
         end_date: 2024
         summary: Department of Earth, Atmospheric, and Planetary Sciences.
+        highlights:
+          - "Advisor: Prof. David A. Minton"
 
       - company: National Space Science Center, Chinese Academy of Sciences
         position: Postdoctoral Research Associate, Interim Research Associate
@@ -68,6 +70,8 @@ cv:
         url: https://english.nssc.ac.cn/
         start_date: 2020
         end_date: 2021
+        highlights:
+          - "Advisor: Prof. Yang Liu"
 
     Grants and Funding:
       - label: "Chang'E 5 Lunar Sample Analysis Program (CE5C0000YJYX051)"
