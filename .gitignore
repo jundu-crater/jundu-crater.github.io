@@ -1,0 +1,32 @@
+_site
+.bundle
+.DS_Store
+.idea
+.jekyll-cache
+.jekyll-metadata
+.ruby-version
+.sass-cache
+.tweet-cache
+.venv
+assets/libs/
+assets/rendercv/rendercv_output/*.typ
+al-folio-upgrade-report.md
+node_modules/
+output/playwright/
+test-results/
+vendor
+
+# Python bytecode from bin/ helper scripts
+__pycache__/
+*.pyc
+
+# The supplied originals contain private information (phone, birth date, home
+# address). Keep them local; the website uses the public files under assets/.
+英文/
+photo.jpg
+
+# LaTeX build by-products for the public CV
+cv/*.aux
+cv/*.log
+cv/*.out
+cv/*.synctex.gz

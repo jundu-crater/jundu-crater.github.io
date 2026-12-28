@@ -1,0 +1,5 @@
+# Optional: link co-authors to their profiles.
+# Format:
+# "minton":
+#   - firstname: ["David", "D.", "David A."]
+#     url: https://example.edu/

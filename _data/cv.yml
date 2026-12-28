@@ -1,0 +1,132 @@
+cv:
+  name: Jun Du
+  label: Associate Professor, Planetary Science
+  email: dujun@nssc.ac.cn
+  website: https://jundu.github.io
+  location: Beijing, China
+  summary: >
+    Planetary scientist investigating how impact cratering, volcanism, and space weathering
+    shape the surfaces and interiors of the Moon, Mercury, and other planetary bodies. My
+    work combines numerical modeling, remote-sensing observations, and measurements of
+    returned lunar samples to reconstruct the geological evolution of the solar system.
+
+  address:
+    city: Beijing
+    region: China
+    countryCode: CN
+
+  sections:
+    Education:
+      - institution: Peking University
+        location: Beijing, China
+        url: https://www.pku.edu.cn/
+        area: Photogrammetry and Remote Sensing
+        studyType: Ph.D.
+        start_date: 2013
+        end_date: 2020
+        highlights:
+          - "Advisor: Prof. Wenzhe Fa, School of Earth and Space Sciences"
+
+      - institution: Université Côte d'Azur
+        location: Nice, France
+        url: https://univ-cotedazur.fr/
+        area: Earth, Space, and Universe Sciences
+        studyType: Dual Ph.D.
+        start_date: 2017
+        end_date: 2020
+        highlights:
+          - "Advisor: Prof. Mark A. Wieczorek, Observatoire de la Côte d'Azur"
+
+      - institution: Chengdu University of Technology
+        location: Chengdu, China
+        url: https://www.cdut.edu.cn/
+        area: Spatial Information and Digital Technology
+        studyType: B.Sc.
+        start_date: 2009
+        end_date: 2013
+
+    Experience:
+      - company: National Space Science Center, Chinese Academy of Sciences
+        position: Associate Professor
+        location: Beijing, China
+        url: https://english.nssc.ac.cn/
+        start_date: 2025
+        end_date: Present
+        summary: Research on lunar and planetary surface processes, impact cratering, volcanism, and returned samples.
+
+      - company: Purdue University
+        position: Postdoctoral Research Associate
+        location: West Lafayette, USA
+        url: https://www.purdue.edu/
+        start_date: 2021
+        end_date: 2024
+        summary: Department of Earth, Atmospheric, and Planetary Sciences.
+
+      - company: National Space Science Center, Chinese Academy of Sciences
+        position: Postdoctoral Research Associate, Interim Research Associate
+        location: Beijing, China
+        url: https://english.nssc.ac.cn/
+        start_date: 2020
+        end_date: 2021
+
+    Grants and Funding:
+      - label: "Chang'E 5 Lunar Sample Analysis Program (CE5C0000YJYX051)"
+        details: Principal Investigator, 2021–2022
+      - label: "Young Talent Program of the National Space Science Center (E1PD40011S)"
+        details: Principal Investigator, 2021
+      - label: "China Scholarship Council Fellowship (201606010077)"
+        details: Principal Investigator, 2017–2018
+      - label: "NASA Lunar Data Analysis Program (80NSSC21K1719)"
+        details: Participant, 2021–2024
+      - label: "NASA Solar System Workings (NNH24ZDA001N-SSW)"
+        details: Science-PI (submitted), 2024–2027
+
+    Research Interests:
+      - bullet: "Numerical simulations of surface processes on the Moon and planets, with a focus on impact cratering and volcanism."
+      - bullet: "Implications of surface processes for the evolution of the Moon and planets, including the orbital evolution of small bodies and the internal thermochemical evolution of planets."
+      - bullet: "Analysis of returned samples from the Moon and planets (e.g., Chang'E-5, Chang'E-6, and future Tianwen-2 and Tianwen-3), investigating the source craters of impact melts and the physical and chemical modification of samples by micrometeoroid bombardment."
+
+    Awards:
+      - title: Purdue Postdoc Travel Grant
+        date: 2024
+        awarder: Purdue University
+      - title: Peking University President's Scholarship
+        date: 2013
+        awarder: Peking University
+        summary: Awarded for 2013–2015.
+      - title: Second Prize Scholarship
+        date: 2014
+        awarder: China Aerospace Science and Technology Corporation
+      - title: Second Prize, Mathematical Modeling Competition for College Students
+        date: 2012
+      - title: National Scholarship
+        date: 2012
+
+    Service:
+      - bullet: "Reviewer for <em>Journal of Geophysical Research: Planets</em>."
+
+    Skills:
+      - name: Programming
+        keywords:
+          - Python
+          - Fortran
+          - MATLAB
+          - C++
+      - name: Scientific Software
+        keywords:
+          - ArcGIS
+          - QGIS
+          - ENVI
+          - GDAL
+          - LaTeX
+          - GMT
+          - CTEM
+          - iSALE
+          - MARSSIM
+
+    Professional Memberships:
+      - bullet: "Member of the American Astronomical Society."
+
+    Media Coverage:
+      - bullet: "<a href='https://mp.weixin.qq.com/s/OdJ_-ayFgRAaLmqH2bZYUQ'>\"Major Discovery at the Chang'e-5 Landing Site\"</a>, Xinhua News Agency (in Chinese)."
+      - bullet: "<a href='https://www.cas.cn/cm/202209/t20220916_4847907.shtml'>\"The Chang'e-5 Landing Site Has Experienced at Least Four Volcanic Eruptions\"</a>, Chinese Academy of Sciences (in Chinese)."

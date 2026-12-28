@@ -1,0 +1,13 @@
+# Social links shown at the bottom of the About page and in search results.
+# Order here controls the order of the icons on the site.
+
+email: dujun@nssc.ac.cn
+scholar_userid: DNgsXcoAAAAJ
+orcid_id: 0000-0001-9994-2599
+github_username: jundu-dr-crater
+cv_pdf: /assets/pdf/Jun_Du_CV.pdf
+
+# Uncomment and fill in to show additional profiles.
+# linkedin_username:
+# x_username:
+# wechat_qr: wechat-qr.png

@@ -1,0 +1,63 @@
+"JGRP":
+  url: https://agupubs.onlinelibrary.wiley.com/journal/21699100
+  color: "#1C6B9C"
+
+"GRL":
+  url: https://agupubs.onlinelibrary.wiley.com/journal/19448007
+  color: "#1C6B9C"
+
+"PSJ":
+  url: https://iopscience.iop.org/journal/2632-3338
+  color: "#4B3F72"
+
+"AJ":
+  url: https://iopscience.iop.org/journal/1538-3881
+  color: "#4B3F72"
+
+"Nature":
+  url: https://www.nature.com/
+  color: "#B31B1B"
+
+"Nat. Astron.":
+  url: https://www.nature.com/natastron/
+  color: "#B31B1B"
+
+"Nat. Commun.":
+  url: https://www.nature.com/ncomms/
+  color: "#B31B1B"
+
+"PNAS":
+  url: https://www.pnas.org/
+  color: "#9B6A2F"
+
+"Icarus":
+  url: https://www.sciencedirect.com/journal/icarus
+  color: "#2F6E5B"
+
+"EPSL":
+  url: https://www.sciencedirect.com/journal/earth-and-planetary-science-letters
+  color: "#2F6E5B"
+
+"RAA":
+  url: https://iopscience.iop.org/journal/1674-4527
+  color: "#4B3F72"
+
+"Radio Sci.":
+  url: https://agupubs.onlinelibrary.wiley.com/journal/19447981
+  color: "#6C5B7B"
+
+"Acta Astronaut.":
+  url: https://www.sciencedirect.com/journal/acta-astronautica
+  color: "#6C5B7B"
+
+"ASR":
+  url: https://www.sciencedirect.com/journal/advances-in-space-research
+  color: "#6C5B7B"
+
+"SSPMA":
+  url: https://www.sciengine.com/SSPMA/home
+  color: "#5D6D7E"
+
+"CEA":
+  url: https://www.ceaj.org/
+  color: "#5D6D7E"
