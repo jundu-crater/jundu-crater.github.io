@@ -14,5 +14,5 @@ for pass in 1 2; do
 done
 
 cp Jun_Du_CV.pdf "$ROOT/assets/pdf/Jun_Du_CV.pdf"
-rm -f Jun_Du_CV.aux Jun_Du_CV.log Jun_Du_CV.out Jun_Du_CV.synctex.gz
+rm -f Jun_Du_CV.aux Jun_Du_CV.log Jun_Du_CV.out Jun_Du_CV.synctex.gz Jun_Du_CV.pdf
 echo "Updated $ROOT/assets/pdf/Jun_Du_CV.pdf"
