@@ -48,7 +48,8 @@ For research collaborations or speaking invitations, please [email me](mailto:du
   }
 
   .news-heading,
-  .grants-heading {
+  .grants-heading,
+  .publications-heading {
     display: flex;
     align-items: baseline;
     justify-content: space-between;
@@ -56,7 +57,8 @@ For research collaborations or speaking invitations, please [email me](mailto:du
   }
 
   .news-heading .section-more,
-  .grants-heading .section-more {
+  .grants-heading .section-more,
+  .publications-heading .section-more {
     font-size: 0.45em;
     font-weight: 400;
     text-transform: none;
