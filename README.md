@@ -4,7 +4,7 @@
 
 - 线上地址：<https://jundu-crater.github.io>
 - 主页内容：个人简介、研究兴趣、研究经费、新闻和精选论文
-- 其他页面：Research、Publications、Group、Photo、CV、News、Grants
+- 其他页面：News、Research、Publications、Grants、CV、Group、Photo
 
 ## 本地预览
 

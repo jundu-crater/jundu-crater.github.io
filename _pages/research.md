@@ -4,7 +4,7 @@ title: Research
 permalink: /research/
 description: How impacts, volcanism, and space weathering shape the surfaces and interiors of planetary bodies.
 nav: true
-nav_order: 3
+nav_order: 2
 ---
 
 Planetary surfaces record billions of years of change. My research connects the processes that modify them — impact cratering, volcanism, and space weathering — to the records they leave in crater morphology, subsurface stratigraphy, and returned samples.

@@ -4,7 +4,7 @@ title: Photo
 permalink: /photo/
 description: Moments from conferences, travels, and everyday life.
 nav: true
-nav_order: 5
+nav_order: 7
 images:
   lightbox2: true
 ---
