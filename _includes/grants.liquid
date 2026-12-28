@@ -1,0 +1,45 @@
+<style>
+  .grant-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .grant-item {
+    padding-left: 0.9rem;
+    border-left: 3px solid var(--global-theme-color);
+  }
+
+  .grant-funder {
+    font-size: 0.95rem;
+  }
+
+  .grant-title {
+    margin-top: 0.15rem;
+    font-style: italic;
+  }
+
+  .grant-meta {
+    margin-top: 0.15rem;
+    font-size: 0.86rem;
+    opacity: 0.72;
+  }
+</style>
+
+{% assign grant_limit = include.limit | default: site.data.grants.size %}
+<div class="grant-list">
+  {% for grant in site.data.grants limit: grant_limit %}
+    <div class="grant-item">
+      <div class="grant-funder">
+        <strong>{{ grant.funder }}</strong>{% if grant.program %} · {{ grant.program }}{% endif %}
+      </div>
+      {% if grant.title %}
+        <div class="grant-title">{{ grant.title }}</div>
+      {% endif %}
+      <div class="grant-meta">
+        {% if grant.number %}Grant {{ grant.number }} · {% endif %}{{ grant.period }}{% if grant.amount %} · {{ grant.amount }}{% endif %} · {{ grant.role }}
+      </div>
+    </div>
+  {% endfor %}
+</div>

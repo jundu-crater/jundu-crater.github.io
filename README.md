@@ -1,10 +1,10 @@
 # Jun Du — 个人学术网站
 
-基于 [al-folio](https://github.com/alshedivat/al-folio) 构建的个人学术网站，包含主页、研究、论文、新闻和 CV。
+基于 [al-folio](https://github.com/alshedivat/al-folio) 构建的个人学术网站，包含主页、研究、论文、新闻、经费和 CV。
 
 - 线上地址：<https://jundu-crater.github.io>
-- 主页内容：个人简介、研究兴趣、新闻和精选论文
-- 其他页面：Research、Publications、Group、Photo、CV、News
+- 主页内容：个人简介、研究兴趣、研究经费、新闻和精选论文
+- 其他页面：Research、Publications、Group、Photo、CV、News、Grants
 
 ## 本地预览
 
@@ -46,6 +46,8 @@ bundle install
 | Photo 照片 | `assets/img/photos/` |
 | 论文 | `_bibliography/papers.bib` |
 | 新闻 | `_news/` |
+| Grants 完整列表 | `_pages/grants.md` |
+| Grants 数据（首页显示前 5 项） | `_data/grants.yml` |
 | 社交链接（邮箱、Google Scholar、ORCID、GitHub、CV） | `_data/socials.yml` |
 | CV 网页版 | `_data/cv.yml` |
 | CV PDF 源文件 | `cv/Jun_Du_CV.tex` |

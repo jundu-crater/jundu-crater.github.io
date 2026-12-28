@@ -44,7 +44,7 @@ layout: default
     {% if page.announcements and page.announcements.enabled %}
       <h2 class="news-heading">
         <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
-        <a class="news-more" href="{{ '/news/' | relative_url }}">More</a>
+        <a class="section-more" href="{{ '/news/' | relative_url }}">More</a>
       </h2>
       {% include news.liquid limit=true %}
     {% endif %}
