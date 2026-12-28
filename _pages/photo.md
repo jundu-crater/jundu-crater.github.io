@@ -12,42 +12,8 @@ images:
 <div class="photo-gallery">
   <div class="photo-row">
     <figure class="photo-card">
-      <a href="{{ '/assets/img/photos/met_2022-08-06.jpg' | relative_url }}" data-lightbox="photos" data-title="August 6, 2022 — The Metropolitan Museum of Art, New York, USA">
-        <img src="{{ '/assets/img/photos/met_2022-08-06.jpg' | relative_url }}" alt="New York City skyline above Central Park, seen from the Metropolitan Museum of Art" width="2000" height="1500" loading="eager">
-      </a>
-      <figcaption class="photo-caption">
-        <time class="photo-date" datetime="2022-08-06">August 6, 2022</time>
-        <span class="photo-location">The Metropolitan Museum of Art, New York, USA</span>
-      </figcaption>
-    </figure>
-  </div>
-
-  <div class="photo-row two">
-    <figure class="photo-card">
-      <a href="{{ '/assets/img/photos/woodlands_2023-03-14.jpg' | relative_url }}" data-lightbox="photos" data-title="March 14, 2023 — The Woodlands, Texas, USA">
-        <img src="{{ '/assets/img/photos/woodlands_2023-03-14.jpg' | relative_url }}" alt="Audience at a conference talk in a lecture hall" width="2000" height="1274" loading="lazy">
-      </a>
-      <figcaption class="photo-caption">
-        <time class="photo-date" datetime="2023-03-14">March 14, 2023</time>
-        <span class="photo-location">The Woodlands, Texas, USA</span>
-      </figcaption>
-    </figure>
-
-    <figure class="photo-card">
-      <a href="{{ '/assets/img/photos/west_lafayette_2023-05-27.jpg' | relative_url }}" data-lightbox="photos" data-title="May 27, 2023 — West Lafayette, Indiana, USA">
-        <img src="{{ '/assets/img/photos/west_lafayette_2023-05-27.jpg' | relative_url }}" alt="Sunset over a pond and path in West Lafayette, Indiana" width="2000" height="1500" loading="lazy">
-      </a>
-      <figcaption class="photo-caption">
-        <time class="photo-date" datetime="2023-05-27">May 27, 2023</time>
-        <span class="photo-location">West Lafayette, Indiana, USA</span>
-      </figcaption>
-    </figure>
-  </div>
-
-  <div class="photo-row">
-    <figure class="photo-card">
       <a href="{{ '/assets/img/photos/mauna_kea_2024-08-01.jpg' | relative_url }}" data-lightbox="photos" data-title="August 1, 2024 — Mauna Kea, Hawaii, USA">
-        <img src="{{ '/assets/img/photos/mauna_kea_2024-08-01.jpg' | relative_url }}" alt="Panoramic view of the Mauna Kea observatories and summit access road" width="2600" height="610" loading="lazy">
+        <img src="{{ '/assets/img/photos/mauna_kea_2024-08-01.jpg' | relative_url }}" alt="Panoramic view of the Mauna Kea observatories and summit access road" width="2600" height="610" loading="eager">
       </a>
       <figcaption class="photo-caption">
         <time class="photo-date" datetime="2024-08-01">August 1, 2024</time>
@@ -67,8 +33,43 @@ images:
       </figcaption>
     </figure>
   </div>
-</div>
 
+  <div class="photo-row">
+    <figure class="photo-card">
+      <a href="{{ '/assets/img/photos/west_lafayette_2023-05-27.jpg' | relative_url }}" data-lightbox="photos" data-title="May 27, 2023 — West Lafayette, Indiana, USA">
+        <img src="{{ '/assets/img/photos/west_lafayette_2023-05-27.jpg' | relative_url }}" alt="Sunset over a pond and path in West Lafayette, Indiana" width="2000" height="1500" loading="lazy">
+      </a>
+      <figcaption class="photo-caption">
+        <time class="photo-date" datetime="2023-05-27">May 27, 2023</time>
+        <span class="photo-location">West Lafayette, Indiana, USA</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="photo-row">
+    <figure class="photo-card">
+      <a href="{{ '/assets/img/photos/woodlands_2023-03-14.jpg' | relative_url }}" data-lightbox="photos" data-title="March 14, 2023 — The Woodlands, Texas, USA">
+        <img src="{{ '/assets/img/photos/woodlands_2023-03-14.jpg' | relative_url }}" alt="Audience at a conference talk in a lecture hall" width="2000" height="1274" loading="lazy">
+      </a>
+      <figcaption class="photo-caption">
+        <time class="photo-date" datetime="2023-03-14">March 14, 2023</time>
+        <span class="photo-location">The Woodlands, Texas, USA</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="photo-row">
+    <figure class="photo-card">
+      <a href="{{ '/assets/img/photos/met_2022-08-06.jpg' | relative_url }}" data-lightbox="photos" data-title="August 6, 2022 — The Metropolitan Museum of Art, New York, USA">
+        <img src="{{ '/assets/img/photos/met_2022-08-06.jpg' | relative_url }}" alt="New York City skyline above Central Park, seen from the Metropolitan Museum of Art" width="2000" height="1500" loading="lazy">
+      </a>
+      <figcaption class="photo-caption">
+        <time class="photo-date" datetime="2022-08-06">August 6, 2022</time>
+        <span class="photo-location">The Metropolitan Museum of Art, New York, USA</span>
+      </figcaption>
+    </figure>
+  </div>
+</div>
 
 <style>
   .photo-gallery {
@@ -82,10 +83,6 @@ images:
     grid-template-columns: minmax(0, 1fr);
     gap: 1.25rem;
     align-items: start;
-  }
-
-  .photo-row.two {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .photo-row.portrait {
@@ -132,10 +129,6 @@ images:
   }
 
   @media (max-width: 700px) {
-    .photo-row.two {
-      grid-template-columns: minmax(0, 1fr);
-    }
-
     .photo-row.portrait {
       grid-template-columns: minmax(0, 320px);
     }
