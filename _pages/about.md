@@ -121,10 +121,18 @@ For research collaborations or speaking invitations, please [email me](mailto:du
     font-weight: 400;
   }
 
-  .news-more {
-    margin-top: 0.35rem;
-    text-align: right;
-    font-size: 0.9rem;
+  .news-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .news-heading .news-more {
+    font-size: 0.45em;
+    font-weight: 400;
+    text-transform: none;
+    white-space: nowrap;
   }
 
   .post h2 {
