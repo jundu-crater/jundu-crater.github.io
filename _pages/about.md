@@ -33,9 +33,7 @@ I received my Ph.D. in Photogrammetry and Remote Sensing from Peking University 
 
 For research collaborations or speaking invitations, please [email me](mailto:dujun@nssc.ac.cn).
 
-<h2 class="grants-heading">Grants and Funding</h2>
-
-<p class="grant-note">USD amounts are approximate, converted at 1 USD ≈ 6.69 CNY (December 2026). Amounts are shown where available.</p>
+<h2 class="grants-heading">Grants</h2>
 
 <div class="grant-list">
   <div class="grant-item">
@@ -90,12 +88,6 @@ For research collaborations or speaking invitations, please [email me](mailto:du
 </div>
 
 <style>
-  .grant-note {
-    margin-bottom: 1rem;
-    font-size: 0.86rem;
-    opacity: 0.7;
-  }
-
   .grant-list {
     display: flex;
     flex-direction: column;
