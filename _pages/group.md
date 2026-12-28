@@ -2,7 +2,6 @@
 layout: page
 title: Group
 permalink: /group/
-description: Students in the group at the National Space Science Center, Chinese Academy of Sciences.
 nav: true
 nav_order: 6
 ---

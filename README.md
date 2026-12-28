@@ -66,7 +66,7 @@ bundle install
   year = {2026},
   doi = {10.xxxx/xxxxx},
   url = {https://doi.org/10.xxxx/xxxxx},
-  abbr = {JGRP}
+  abbr = {JGR-P}
 }
 ```
 

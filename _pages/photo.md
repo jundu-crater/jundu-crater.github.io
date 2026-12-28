@@ -2,7 +2,6 @@
 layout: page
 title: Photo
 permalink: /photo/
-description: Moments from conferences, travels, and everyday life.
 nav: true
 nav_order: 7
 images:
