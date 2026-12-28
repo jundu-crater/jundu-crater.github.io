@@ -1,6 +1,6 @@
 cv:
   name: Jun Du
-  label: Associate Professor, Planetary Science
+  label: Associate Professor (Project Professor), Planetary Science
   email: dujun@nssc.ac.cn
   website: https://jundu-crater.github.io
   location: Beijing, China
@@ -31,7 +31,7 @@ cv:
         location: Nice, France
         url: https://univ-cotedazur.fr/
         area: Earth, Space, and Universe Sciences
-        studyType: Dual Ph.D.
+        studyType: Ph.D. (Dual)
         start_date: 2017
         end_date: 2020
         highlights:
@@ -47,12 +47,12 @@ cv:
 
     Experience:
       - company: National Space Science Center, Chinese Academy of Sciences
-        position: Associate Professor
+        position: Associate Professor (Project Professor)
         location: Beijing, China
         url: https://english.nssc.ac.cn/
         start_date: 2025
         end_date: Present
-        summary: Research on lunar and planetary surface processes, impact cratering, volcanism, and returned samples.
+        summary: State Key Laboratory of Solar Activity and Space Weather
 
       - company: Purdue University
         position: Postdoctoral Research Associate
@@ -72,14 +72,10 @@ cv:
     Grants and Funding:
       - label: "Chang'E 5 Lunar Sample Analysis Program (CE5C0000YJYX051)"
         details: Principal Investigator, 2021–2022
-      - label: "Young Talent Program of the National Space Science Center (E1PD40011S)"
-        details: Principal Investigator, 2021
       - label: "China Scholarship Council Fellowship (201606010077)"
         details: Principal Investigator, 2017–2018
       - label: "NASA Lunar Data Analysis Program (80NSSC21K1719)"
         details: Participant, 2021–2024
-      - label: "NASA Solar System Workings (NNH24ZDA001N-SSW)"
-        details: Science-PI (submitted), 2024–2027
 
     Research Interests:
       - bullet: "Numerical simulations of surface processes on the Moon and planets, with a focus on impact cratering and volcanism."
@@ -94,39 +90,8 @@ cv:
         date: 2013
         awarder: Peking University
         summary: Awarded for 2013–2015.
-      - title: Second Prize Scholarship
-        date: 2014
-        awarder: China Aerospace Science and Technology Corporation
-      - title: Second Prize, Mathematical Modeling Competition for College Students
-        date: 2012
       - title: National Scholarship
         date: 2012
 
     Service:
       - bullet: "Reviewer for <em>Journal of Geophysical Research: Planets</em>."
-
-    Skills:
-      - name: Programming
-        keywords:
-          - Python
-          - Fortran
-          - MATLAB
-          - C++
-      - name: Scientific Software
-        keywords:
-          - ArcGIS
-          - QGIS
-          - ENVI
-          - GDAL
-          - LaTeX
-          - GMT
-          - CTEM
-          - iSALE
-          - MARSSIM
-
-    Professional Memberships:
-      - bullet: "Member of the American Astronomical Society."
-
-    Media Coverage:
-      - bullet: "<a href='https://mp.weixin.qq.com/s/OdJ_-ayFgRAaLmqH2bZYUQ'>\"Major Discovery at the Chang'e-5 Landing Site\"</a>, Xinhua News Agency (in Chinese)."
-      - bullet: "<a href='https://www.cas.cn/cm/202209/t20220916_4847907.shtml'>\"The Chang'e-5 Landing Site Has Experienced at Least Four Volcanic Eruptions\"</a>, Chinese Academy of Sciences (in Chinese)."

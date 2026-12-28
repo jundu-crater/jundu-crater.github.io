@@ -29,10 +29,4 @@ Returned samples provide ground truth that remote sensing alone cannot supply. I
 
 **Selected papers:** [Du et al. (2026, *PSJ*)](https://doi.org/10.3847/PSJ/ae63c7) · [Du et al. (2026, *AJ*)](https://doi.org/10.3847/1538-3881/ae6333) · [Xu et al. (2022)](https://doi.org/10.1073/pnas.2214395119)
 
-## Current questions
-
-- How can crater morphology be inverted to recover the history of a planetary surface?
-- How long did volcanism persist on the Moon and Mercury, and what does it reveal about their interiors?
-- How do micrometeoroid impacts and space weathering modify returned samples across scales?
-
 For research collaborations, speaking invitations, or media inquiries, please [email me](mailto:dujun@nssc.ac.cn).

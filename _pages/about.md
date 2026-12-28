@@ -1,15 +1,15 @@
 ---
 layout: about
-title: About
+title: about
 permalink: /
-subtitle: Associate Professor, <a href='https://english.nssc.ac.cn/'>National Space Science Center</a>, Chinese Academy of Sciences
+subtitle: Associate Professor (Project Professor), <a href='https://english.nssc.ac.cn/'>National Space Science Center</a>, Chinese Academy of Sciences
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Associate Professor<br>Chinese Academy of Sciences<br>Beijing, China</p>
+    <p>Associate Professor (Project Professor)<br>Chinese Academy of Sciences<br>Beijing, China</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -25,7 +25,7 @@ latest_posts:
   limit: 3
 ---
 
-I am an Associate Professor at the [National Space Science Center (NSSC)](https://english.nssc.ac.cn/), Chinese Academy of Sciences. My research explores how **impact cratering, volcanism, and space weathering** shape the surfaces of the Moon, Mercury, and other planetary bodies. By combining numerical modeling, remote-sensing observations, and laboratory measurements of returned lunar samples, I aim to reconstruct the geological evolution of the solar system.
+I am an Associate Professor (Project Professor) at the [National Space Science Center (NSSC)](https://english.nssc.ac.cn/), Chinese Academy of Sciences. My research explores how **impact cratering, volcanism, and space weathering** shape the surfaces of the Moon, Mercury, and other planetary bodies. By combining numerical modeling, remote-sensing observations, and laboratory measurements of returned lunar samples, I aim to reconstruct the geological evolution of the solar system.
 
 My work has been published in *Journal of Geophysical Research: Planets*, *Geophysical Research Letters*, *Nature Communications*, *PNAS*, and *Nature Astronomy*, with first-authored results on the Chang'E-5 and Chang'E-6 missions appearing in *The Planetary Science Journal* and *The Astronomical Journal*. I have been recognized with the Peking University President's Scholarship and support from the NASA Lunar Data Analysis Program, and my research has been featured by Xinhua News Agency and the Chinese Academy of Sciences.
 

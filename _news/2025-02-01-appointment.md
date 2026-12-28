@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I joined the National Space Science Center, Chinese Academy of Sciences, as an Associate Professor.
+I joined the National Space Science Center, Chinese Academy of Sciences, as an Associate Professor (Project Professor).

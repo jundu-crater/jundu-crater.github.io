@@ -6,6 +6,10 @@
   url: https://agupubs.onlinelibrary.wiley.com/journal/19448007
   color: "#1C6B9C"
 
+"GCA":
+  url: https://www.sciencedirect.com/journal/geochimica-et-cosmochimica-acta
+  color: "#7A5A3A"
+
 "PSJ":
   url: https://iopscience.iop.org/journal/2632-3338
   color: "#4B3F72"
