@@ -1,6 +1,6 @@
 ---
 layout: about
-title: About
+title: Home
 permalink: /
 subtitle: Associate Professor (Project Professor), <a href='https://english.nssc.ac.cn/'>National Space Science Center</a>, Chinese Academy of Sciences
 
@@ -119,6 +119,12 @@ For research collaborations or speaking invitations, please [email me](mailto:du
     content: "（都骏）";
     font-size: 0.75em;
     font-weight: 400;
+  }
+
+  .news-more {
+    margin-top: 0.35rem;
+    text-align: right;
+    font-size: 0.9rem;
   }
 
   .post h2 {
