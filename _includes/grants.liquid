@@ -30,7 +30,7 @@
         <strong>{{ grant.funder }}</strong>{% if grant.program %} · {{ grant.program }}{% endif %}
       </div>
       <div class="grant-meta">
-        {% if grant.number %}Grant {{ grant.number }} · {% endif %}{{ grant.period }}{% if grant.amount %} · {{ grant.amount }}{% endif %} · {{ grant.role }}
+        {% if grant.number %}No. {{ grant.number }} · {% endif %}{{ grant.period }}{% if grant.amount %} · {{ grant.amount }}{% endif %} · {{ grant.role }}
       </div>
     </div>
   {% endfor %}
