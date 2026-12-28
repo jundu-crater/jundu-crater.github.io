@@ -25,7 +25,7 @@ cv:
         start_date: 2013
         end_date: 2020
         highlights:
-          - "Advisor: Prof. Wenzhe Fa, School of Earth and Space Sciences"
+          - "Advisor: Prof. Wenzhe Fa"
 
       - institution: Université Côte d'Azur
         location: Nice, France
@@ -35,7 +35,7 @@ cv:
         start_date: 2017
         end_date: 2020
         highlights:
-          - "Advisor: Prof. Mark A. Wieczorek, Observatoire de la Côte d'Azur"
+          - "Advisor: Prof. Mark A. Wieczorek"
 
       - institution: Chengdu University of Technology
         location: Chengdu, China
