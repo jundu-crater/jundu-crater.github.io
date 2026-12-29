@@ -68,6 +68,90 @@ images:
       </figcaption>
     </figure>
   </div>
+  <div class="photo-row">
+    <figure class="photo-card">
+      <a href="{{ '/assets/img/photos/jokulsarlon_2018-08-22.jpg' | relative_url }}" data-lightbox="photos" data-title="August 22, 2018 — Jökulsárlón, Iceland">
+        <img src="{{ '/assets/img/photos/jokulsarlon_2018-08-22.jpg' | relative_url }}" alt="Icebergs in the Jökulsárlón glacier lagoon" width="2000" height="1500" loading="lazy">
+      </a>
+      <figcaption class="photo-caption">
+        <time class="photo-date" datetime="2018-08-22">August 22, 2018</time>
+        <span class="photo-location">Jökulsárlón, Iceland</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="photo-row">
+    <figure class="photo-card">
+      <a href="{{ '/assets/img/photos/grindelwald_2018-08-19.jpg' | relative_url }}" data-lightbox="photos" data-title="August 19, 2018 — Grindelwald, Switzerland">
+        <img src="{{ '/assets/img/photos/grindelwald_2018-08-19.jpg' | relative_url }}" alt="View over Grindelwald and the surrounding valley" width="2000" height="1500" loading="lazy">
+      </a>
+      <figcaption class="photo-caption">
+        <time class="photo-date" datetime="2018-08-19">August 19, 2018</time>
+        <span class="photo-location">Grindelwald, Switzerland</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="photo-row portrait">
+    <figure class="photo-card">
+      <a href="{{ '/assets/img/photos/diamond_beach_2018-08-05.jpg' | relative_url }}" data-lightbox="photos" data-title="August 5, 2018 — Diamond Beach, Iceland">
+        <img src="{{ '/assets/img/photos/diamond_beach_2018-08-05.jpg' | relative_url }}" alt="Ice chunks on the black sand at Diamond Beach, Iceland" width="1125" height="2000" loading="lazy">
+      </a>
+      <figcaption class="photo-caption">
+        <time class="photo-date" datetime="2018-08-05">August 5, 2018</time>
+        <span class="photo-location">Diamond Beach, Iceland</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="photo-row portrait">
+    <figure class="photo-card">
+      <a href="{{ '/assets/img/photos/charles_bridge_2017-12-30.jpg' | relative_url }}" data-lightbox="photos" data-title="December 30, 2017 — Charles Bridge, Prague, Czech Republic">
+        <img src="{{ '/assets/img/photos/charles_bridge_2017-12-30.jpg' | relative_url }}" alt="Old Town Bridge Tower and statues on Charles Bridge at night" width="1500" height="2000" loading="lazy">
+      </a>
+      <figcaption class="photo-caption">
+        <time class="photo-date" datetime="2017-12-30">December 30, 2017</time>
+        <span class="photo-location">Charles Bridge, Prague, Czech Republic</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="photo-row">
+    <figure class="photo-card">
+      <a href="{{ '/assets/img/photos/louvre_2017-07-15.jpg' | relative_url }}" data-lightbox="photos" data-title="July 15, 2017 — The Louvre, Paris, France">
+        <img src="{{ '/assets/img/photos/louvre_2017-07-15.jpg' | relative_url }}" alt="The illuminated Louvre Pyramid at night" width="2000" height="1500" loading="lazy">
+      </a>
+      <figcaption class="photo-caption">
+        <time class="photo-date" datetime="2017-07-15">July 15, 2017</time>
+        <span class="photo-location">The Louvre, Paris, France</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="photo-row portrait">
+    <figure class="photo-card">
+      <a href="{{ '/assets/img/photos/arc_de_triomphe_2017-07-14.jpg' | relative_url }}" data-lightbox="photos" data-title="July 14, 2017 — Arc de Triomphe, Paris, France">
+        <img src="{{ '/assets/img/photos/arc_de_triomphe_2017-07-14.jpg' | relative_url }}" alt="The Arc de Triomphe in Paris" width="1500" height="2000" loading="lazy">
+      </a>
+      <figcaption class="photo-caption">
+        <time class="photo-date" datetime="2017-07-14">July 14, 2017</time>
+        <span class="photo-location">Arc de Triomphe, Paris, France</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="photo-row">
+    <figure class="photo-card">
+      <a href="{{ '/assets/img/photos/nordlingen_2017-06-22.jpg' | relative_url }}" data-lightbox="photos" data-title="June 22, 2017 — Nördlingen, Germany">
+        <img src="{{ '/assets/img/photos/nordlingen_2017-06-22.jpg' | relative_url }}" alt="Model of the circular walled town of Nördlingen" width="2000" height="1500" loading="lazy">
+      </a>
+      <figcaption class="photo-caption">
+        <time class="photo-date" datetime="2017-06-22">June 22, 2017</time>
+        <span class="photo-location">Nördlingen, Germany</span>
+      </figcaption>
+    </figure>
+  </div>
+
 </div>
 
 <style>
@@ -82,6 +166,11 @@ images:
     grid-template-columns: minmax(0, 1fr);
     gap: 1.25rem;
     align-items: start;
+  }
+
+  .photo-row.portrait {
+    grid-template-columns: minmax(0, 380px);
+    justify-content: center;
   }
 
   .photo-card {
@@ -122,4 +211,9 @@ images:
     opacity: 0.72;
   }
 
+  @media (max-width: 700px) {
+    .photo-row.portrait {
+      grid-template-columns: minmax(0, 320px);
+    }
+  }
 </style>
