@@ -71,7 +71,7 @@ For research collaborations or job opportunities, please [email me](mailto:dujun
       display: block;
       width: auto;
       max-width: 100%;
-      height: 241px;
+      height: 265px;
       margin-left: auto;
       margin-right: auto;
     }
