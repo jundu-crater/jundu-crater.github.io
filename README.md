@@ -43,6 +43,7 @@ bundle install
 | Group 页面 | `_pages/group.md` |
 | 学生照片 | `assets/img/group/` |
 | Photo 页面 | `_pages/photo.md` |
+| Photo 数据（按年份分组的缩略图） | `_data/photos.yml` |
 | Photo 照片 | `assets/img/photos/` |
 | 论文 | `_bibliography/papers.bib` |
 | 新闻 | `_news/` |
