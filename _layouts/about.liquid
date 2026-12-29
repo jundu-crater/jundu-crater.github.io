@@ -66,6 +66,13 @@ layout: default
       {% include selected_papers.liquid %}
     {% endif %}
 
+    <!-- Grants -->
+    <h2 class="grants-heading">
+      <a href="{{ '/grants/' | relative_url }}" style="color: inherit">Grants</a>
+      <a class="section-more" href="{{ '/grants/' | relative_url }}">More</a>
+    </h2>
+    {% include grants.liquid limit=5 %}
+
     <!-- Social -->
     {% if page.social %}
       <div class="social">

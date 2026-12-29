@@ -33,13 +33,6 @@ I received my Ph.D. in Photogrammetry and Remote Sensing from Peking University 
 
 For research collaborations or job opportunities, please [email me](mailto:dujun@nssc.ac.cn).
 
-<h2 class="grants-heading">
-  <a href="{{ '/grants/' | relative_url }}" style="color: inherit">Grants</a>
-  <a class="section-more" href="{{ '/grants/' | relative_url }}">More</a>
-</h2>
-
-{% include grants.liquid limit=5 %}
-
 <style>
   .post-header .post-title::after {
     content: "（都骏）";
@@ -71,6 +64,17 @@ For research collaborations or job opportunities, please [email me](mailto:dujun
 
   .post h2.grants-heading {
     text-transform: none;
+  }
+
+  @media (min-width: 576px) {
+    .profile img {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      height: 344px;
+      margin-left: auto;
+      margin-right: auto;
+    }
   }
 
   @media (max-width: 575.98px) {

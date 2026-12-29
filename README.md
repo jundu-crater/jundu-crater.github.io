@@ -3,7 +3,7 @@
 基于 [al-folio](https://github.com/alshedivat/al-folio) 构建的个人学术网站，包含主页、研究、论文、新闻、经费和 CV。
 
 - 线上地址：<https://jundu-crater.github.io>
-- 主页内容：个人简介、研究兴趣、研究经费、新闻和精选论文
+- 主页内容：个人简介、新闻、精选论文、研究经费
 - 其他页面：News、Research、Publications、Grants、CV、Group、Photo
 
 ## 本地预览
