@@ -25,11 +25,11 @@ latest_posts:
   limit: 3
 ---
 
-I am an Associate Professor (Project Professor) at the [National Space Science Center (NSSC)](https://english.nssc.ac.cn/), Chinese Academy of Sciences. My research explores how **impact cratering, volcanism, and space weathering** shape the surfaces of the Moon, Mercury, and other planetary bodies. By combining numerical modeling, remote-sensing observations, and laboratory measurements of returned lunar samples, I aim to reconstruct the geological evolution of the solar system.
+I am an early-career planetary scientist and an Associate Professor (Project Professor) at the [National Space Science Center (NSSC)](https://english.nssc.ac.cn/), Chinese Academy of Sciences. At NSSC, I am a member of the Planetary Environment and Evolution Research Group, led by [Prof. Yang Liu](https://scholar.google.com/citations?user=8WdMKGAAAAAJ&hl=en).
 
-My work has been published in *Journal of Geophysical Research: Planets*, *Geophysical Research Letters*, *Nature Communications*, *PNAS*, and *Nature Astronomy*, with first-authored results on the Chang'E-5 and Chang'E-6 missions appearing in *The Planetary Science Journal* and *The Astronomical Journal*. I have been recognized with the Peking University President's Scholarship and support from the NASA Lunar Data Analysis Program, and my research has been featured by Xinhua News Agency and the Chinese Academy of Sciences.
+My research focuses on understanding how **impact cratering, volcanism, and space weathering** shape the surfaces of the Moon, Mercury, and other planetary bodies. By integrating numerical modeling, remote-sensing observations, and laboratory analyses of returned lunar samples, I aim to unravel the geological evolution of planetary surfaces across the Solar System.
 
-I received my Ph.D. in Photogrammetry and Remote Sensing from Peking University and a dual Ph.D. in Earth, Space, and Universe Sciences from Université Côte d'Azur. Before joining NSSC in 2020, I was a postdoctoral researcher at Purdue University. I serve as a reviewer for *Journal of Geophysical Research: Planets* and am a member of the American Astronomical Society.
+I received my Ph.D. in Photogrammetry and Remote Sensing from Peking University and a dual Ph.D. in Earth, Space, and Universe Sciences from Université Côte d’Azur in 2020. Before returning to NSSC in 2025, I was a postdoctoral researcher at NSSC (2020–2021) and Purdue University (2021–2024).
 
 For research collaborations or speaking invitations, please [email me](mailto:dujun@nssc.ac.cn).
 
