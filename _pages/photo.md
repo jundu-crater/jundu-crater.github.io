@@ -15,15 +15,17 @@ images:
   <div class="photo-grid">
     {% assign year_photos = photos | where: "year", year %}
     {% for photo in year_photos %}
-      <figure class="photo-thumb">
-        <a href="{{ photo.image | relative_url }}" data-lightbox="photos" data-title="{{ photo.date | date: '%B %-d, %Y' }} — {{ photo.location }}">
-          <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt }}" loading="lazy">
-        </a>
-        <figcaption class="photo-caption">
-          <time class="photo-date" datetime="{{ photo.date }}">{{ photo.date | date: "%B %-d, %Y" }}</time>
-          <span class="photo-location">{{ photo.location }}</span>
-        </figcaption>
-      </figure>
+      <a class="photo-link" href="{{ photo.image | relative_url }}" target="_blank" rel="noopener" data-lightbox="photos" data-title="{{ photo.date | date: '%B %-d, %Y' }} — {{ photo.location }}">
+        <figure class="photo-thumb">
+          <div class="photo-frame">
+            <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt }}" loading="lazy">
+          </div>
+          <figcaption class="photo-caption">
+            <time class="photo-date" datetime="{{ photo.date }}">{{ photo.date | date: "%B %-d, %Y" }}</time>
+            <span class="photo-location">{{ photo.location }}</span>
+          </figcaption>
+        </figure>
+      </a>
     {% endfor %}
   </div>
 {% endfor %}
@@ -41,11 +43,22 @@ images:
     margin-bottom: 2rem;
   }
 
+  .photo-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    cursor: zoom-in;
+  }
+
+  .photo-link:hover {
+    text-decoration: none;
+  }
+
   .photo-thumb {
     margin: 0;
   }
 
-  .photo-thumb a {
+  .photo-frame {
     display: block;
     aspect-ratio: 4 / 3;
     overflow: hidden;
@@ -53,7 +66,7 @@ images:
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
   }
 
-  .photo-thumb img {
+  .photo-frame img {
     display: block;
     width: 100%;
     height: 100%;
@@ -61,7 +74,7 @@ images:
     transition: transform 0.2s ease;
   }
 
-  .photo-thumb a:hover img {
+  .photo-link:hover img {
     transform: scale(1.03);
   }
 
