@@ -23,8 +23,8 @@ images:
 
   <div class="photo-row">
     <figure class="photo-card">
-      <a href="{{ '/assets/img/photos/purdue_portrait_2024-05-22.jpg' | relative_url }}" data-lightbox="photos" data-title="May 22, 2024 — Purdue University, West Lafayette, Indiana, USA">
-        <img src="{{ '/assets/img/photos/purdue_portrait_2024-05-22.jpg' | relative_url }}" alt="Portrait on the Purdue University campus" width="1200" height="791" loading="lazy">
+      <a href="{{ '/assets/img/photos/purdue_2024-05-22.jpg' | relative_url }}" data-lightbox="photos" data-title="May 22, 2024 — Purdue University, West Lafayette, Indiana, USA">
+        <img src="{{ '/assets/img/photos/purdue_2024-05-22.jpg' | relative_url }}" alt="Portrait on the Purdue University campus" width="1200" height="791" loading="lazy">
       </a>
       <figcaption class="photo-caption">
         <time class="photo-date" datetime="2024-05-22">May 22, 2024</time>
