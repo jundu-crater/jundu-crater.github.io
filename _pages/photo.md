@@ -21,10 +21,10 @@ images:
     </figure>
   </div>
 
-  <div class="photo-row portrait">
+  <div class="photo-row">
     <figure class="photo-card">
       <a href="{{ '/assets/img/photos/purdue_portrait_2024-05-22.jpg' | relative_url }}" data-lightbox="photos" data-title="May 22, 2024 — Purdue University, West Lafayette, Indiana, USA">
-        <img src="{{ '/assets/img/photos/purdue_portrait_2024-05-22.jpg' | relative_url }}" alt="Portrait on the Purdue University campus" width="1200" height="1600" loading="lazy">
+        <img src="{{ '/assets/img/photos/purdue_portrait_2024-05-22.jpg' | relative_url }}" alt="Portrait on the Purdue University campus" width="1200" height="791" loading="lazy">
       </a>
       <figcaption class="photo-caption">
         <time class="photo-date" datetime="2024-05-22">May 22, 2024</time>
@@ -84,11 +84,6 @@ images:
     align-items: start;
   }
 
-  .photo-row.portrait {
-    grid-template-columns: minmax(0, 380px);
-    justify-content: center;
-  }
-
   .photo-card {
     margin: 0;
   }
@@ -127,9 +122,4 @@ images:
     opacity: 0.72;
   }
 
-  @media (max-width: 700px) {
-    .photo-row.portrait {
-      grid-template-columns: minmax(0, 320px);
-    }
-  }
 </style>
