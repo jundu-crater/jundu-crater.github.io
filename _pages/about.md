@@ -27,11 +27,11 @@ latest_posts:
 
 I am an early-career planetary scientist and an Associate Professor (Project Professor) at the [National Space Science Center (NSSC)](https://english.nssc.ac.cn/), Chinese Academy of Sciences. At NSSC, I am a member of the Planetary Environment and Evolution Research Group, led by [Prof. Yang Liu](https://scholar.google.com/citations?user=8WdMKGAAAAAJ&hl=en).
 
-My research focuses on understanding how **impact cratering, volcanism, and space weathering** shape the surfaces of the Moon, Mercury, and other planetary bodies. By integrating numerical modeling, remote-sensing observations, and laboratory analyses of returned lunar samples, I aim to unravel the geological evolution of planetary surfaces across the Solar System.
+My research focuses on understanding how **impact cratering, volcanism, and space weathering** shape the surfaces of the Moon, Mercury, and other planetary bodies. By integrating numerical modeling, remote-sensing observations, and laboratory analyses of returned samples, I aim to unravel the geological evolution of planetary surfaces across the Solar System.
 
 I received my Ph.D. in Photogrammetry and Remote Sensing from Peking University and a dual Ph.D. in Earth, Space, and Universe Sciences from Université Côte d’Azur in 2020. Before returning to NSSC in 2025, I was a postdoctoral researcher at NSSC (2020–2021) and Purdue University (2021–2024).
 
-For research collaborations or speaking invitations, please [email me](mailto:dujun@nssc.ac.cn).
+For research collaborations or job opportunities, please [email me](mailto:dujun@nssc.ac.cn).
 
 <h2 class="grants-heading">
   <a href="{{ '/grants/' | relative_url }}" style="color: inherit">Grants</a>
