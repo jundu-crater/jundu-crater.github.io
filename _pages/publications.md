@@ -23,3 +23,5 @@ nav_order: 3
 {% bibliography %}
 
 </div>
+
+<script src="{{ '/assets/js/bold-self-authors.js' | relative_url }}" defer></script>

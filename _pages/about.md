@@ -105,3 +105,5 @@ For research collaborations or job opportunities, please [email me](mailto:dujun
     }
   }
 </style>
+
+<script src="{{ '/assets/js/bold-self-authors.js' | relative_url }}" defer></script>
