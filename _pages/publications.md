@@ -12,6 +12,12 @@ nav_order: 3
 
 {% include bib_search.liquid %}
 
+<style>
+  .publications .author > em {
+    font-weight: 700;
+  }
+</style>
+
 <div class="publications">
 
 {% bibliography %}

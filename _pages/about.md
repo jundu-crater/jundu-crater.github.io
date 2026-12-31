@@ -40,6 +40,10 @@ For research collaborations or job opportunities, please [email me](mailto:dujun
     font-weight: 400;
   }
 
+  .publications .author > em {
+    font-weight: 700;
+  }
+
   .news-heading,
   .grants-heading,
   .publications-heading {
