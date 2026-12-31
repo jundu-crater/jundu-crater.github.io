@@ -65,3 +65,11 @@
 "CEA":
   url: https://www.ceaj.org/
   color: "#5D6D7E"
+
+"SSM":
+  url: http://chkd.cbpt.cnki.net
+  color: "#5D6D7E"
+
+"TCSAE":
+  url: http://www.tcsae.org/nygcxb/home
+  color: "#5D6D7E"
